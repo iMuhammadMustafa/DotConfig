@@ -1,8 +1,10 @@
 ## Firefox
 
-### Top Right UI
-![alt text](firefox_2v1kEErjJV.png)
+### UI
+![alt text](Tabs.png)
 
+### Containers
+![alt text](FirefoxContainers.png)
 
 
 ## NeoVim
